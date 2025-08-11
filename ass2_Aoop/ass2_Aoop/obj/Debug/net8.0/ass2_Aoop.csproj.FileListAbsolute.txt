@@ -1,0 +1,14 @@
+C:\Users\moham\source\repos\ass2_Aoop\ass2_Aoop\bin\Debug\net8.0\ass2_Aoop.exe
+C:\Users\moham\source\repos\ass2_Aoop\ass2_Aoop\bin\Debug\net8.0\ass2_Aoop.deps.json
+C:\Users\moham\source\repos\ass2_Aoop\ass2_Aoop\bin\Debug\net8.0\ass2_Aoop.runtimeconfig.json
+C:\Users\moham\source\repos\ass2_Aoop\ass2_Aoop\bin\Debug\net8.0\ass2_Aoop.dll
+C:\Users\moham\source\repos\ass2_Aoop\ass2_Aoop\bin\Debug\net8.0\ass2_Aoop.pdb
+C:\Users\moham\source\repos\ass2_Aoop\ass2_Aoop\obj\Debug\net8.0\ass2_Aoop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\moham\source\repos\ass2_Aoop\ass2_Aoop\obj\Debug\net8.0\ass2_Aoop.AssemblyInfoInputs.cache
+C:\Users\moham\source\repos\ass2_Aoop\ass2_Aoop\obj\Debug\net8.0\ass2_Aoop.AssemblyInfo.cs
+C:\Users\moham\source\repos\ass2_Aoop\ass2_Aoop\obj\Debug\net8.0\ass2_Aoop.csproj.CoreCompileInputs.cache
+C:\Users\moham\source\repos\ass2_Aoop\ass2_Aoop\obj\Debug\net8.0\ass2_Aoop.dll
+C:\Users\moham\source\repos\ass2_Aoop\ass2_Aoop\obj\Debug\net8.0\refint\ass2_Aoop.dll
+C:\Users\moham\source\repos\ass2_Aoop\ass2_Aoop\obj\Debug\net8.0\ass2_Aoop.pdb
+C:\Users\moham\source\repos\ass2_Aoop\ass2_Aoop\obj\Debug\net8.0\ass2_Aoop.genruntimeconfig.cache
+C:\Users\moham\source\repos\ass2_Aoop\ass2_Aoop\obj\Debug\net8.0\ref\ass2_Aoop.dll
